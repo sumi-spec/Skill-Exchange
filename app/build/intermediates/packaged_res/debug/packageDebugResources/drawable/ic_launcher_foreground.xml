@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Refined Handshake logo path based on the provided image -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84.2,36.4c-2.8,-2.8 -7.3,-2.8 -10,0L57,53.5c-0.6,0.6 -1.5,1 -2.5,1s-1.9,-0.4 -2.5,-1L39.1,40.6c-2.8,-2.8 -7.3,-2.8 -10,0s-2.8,7.3 0,10l15.9,15.9c1.4,1.4 3.3,2.2 5.3,2.2s3.9,-0.8 5.3,-2.2l28.6,-28.6C87,43.7 87,39.2 84.2,36.4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37.5,63.5c-1.4,-1.4 -3.6,-1.4 -5,0l-6.5,6.5c-1.4,1.4 -1.4,3.6 0,5l6.5,6.5c1.4,1.4 3.6,1.4 5,0l6.5,-6.5c1.4,-1.4 1.4,-3.6 0,-5L37.5,63.5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.5,73.5c-1.4,-1.4 -3.6,-1.4 -5,0l-6.5,6.5c-1.4,1.4 -1.4,3.6 0,5l6.5,6.5c1.4,1.4 3.6,1.4 5,0l6.5,-6.5c1.4,-1.4 1.4,-3.6 0,-5L50.5,73.5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63.5,83.5c-1.4,-1.4 -3.6,-1.4 -5,0l-6.5,6.5c-1.4,1.4 -1.4,3.6 0,5l6.5,6.5c1.4,1.4 3.6,1.4 5,0l6.5,-6.5c1.4,-1.4 1.4,-3.6 0,-5L63.5,83.5z" />
+</vector>

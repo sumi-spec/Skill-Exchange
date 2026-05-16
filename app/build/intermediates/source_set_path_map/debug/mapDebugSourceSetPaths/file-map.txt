@@ -1,0 +1,64 @@
+com.example.skillexchange.app-lifecycle-viewmodel-compose-release-0 C:\Users\Admin\.gradle\caches\9.0.0\transforms\03bf4109337052ae8dbe1f3b790f1dba\transformed\lifecycle-viewmodel-compose-release\res
+com.example.skillexchange.app-animation-core-release-1 C:\Users\Admin\.gradle\caches\9.0.0\transforms\040efa28b1aeb4ce634d100c6de1a928\transformed\animation-core-release\res
+com.example.skillexchange.app-lifecycle-viewmodel-ktx-2.8.3-2 C:\Users\Admin\.gradle\caches\9.0.0\transforms\0fd0e8ec79775130ef1d07f65e004c6b\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.example.skillexchange.app-ui-tooling-release-3 C:\Users\Admin\.gradle\caches\9.0.0\transforms\1040c67b7973a66879fd8466eb5821ac\transformed\ui-tooling-release\res
+com.example.skillexchange.app-ui-tooling-preview-release-4 C:\Users\Admin\.gradle\caches\9.0.0\transforms\10bbe56935c746890d9c2ba71f08b900\transformed\ui-tooling-preview-release\res
+com.example.skillexchange.app-savedstate-1.2.1-5 C:\Users\Admin\.gradle\caches\9.0.0\transforms\15eb2ace50d13c6bea7acc52b8bc6b16\transformed\savedstate-1.2.1\res
+com.example.skillexchange.app-core-ktx-1.13.1-6 C:\Users\Admin\.gradle\caches\9.0.0\transforms\18f527422c01a5d2b361c1de2c3bdcd9\transformed\core-ktx-1.13.1\res
+com.example.skillexchange.app-material-release-7 C:\Users\Admin\.gradle\caches\9.0.0\transforms\1a0a4ca4b1ff199611a89445853ab019\transformed\material-release\res
+com.example.skillexchange.app-lifecycle-viewmodel-savedstate-2.8.3-8 C:\Users\Admin\.gradle\caches\9.0.0\transforms\1cc4454c7523abefec134cfbe8fef011\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.example.skillexchange.app-navigation-common-2.7.7-9 C:\Users\Admin\.gradle\caches\9.0.0\transforms\1ebaee40c71ca9584730be15715cb549\transformed\navigation-common-2.7.7\res
+com.example.skillexchange.app-graphics-path-1.0.1-10 C:\Users\Admin\.gradle\caches\9.0.0\transforms\1f72fdac97f92ee446fed1ff5ec7a057\transformed\graphics-path-1.0.1\res
+com.example.skillexchange.app-startup-runtime-1.1.1-11 C:\Users\Admin\.gradle\caches\9.0.0\transforms\205e676c49cb79f209ec1f8d674363b3\transformed\startup-runtime-1.1.1\res
+com.example.skillexchange.app-ui-release-12 C:\Users\Admin\.gradle\caches\9.0.0\transforms\322a7fadecd3bb28c5f17dd42413ace2\transformed\ui-release\res
+com.example.skillexchange.app-runtime-saveable-release-13 C:\Users\Admin\.gradle\caches\9.0.0\transforms\3fd35984ca06218cf1c0dcbf20320e35\transformed\runtime-saveable-release\res
+com.example.skillexchange.app-ui-unit-release-14 C:\Users\Admin\.gradle\caches\9.0.0\transforms\4232c09ffccb8e827db0e8f6f8a54a8b\transformed\ui-unit-release\res
+com.example.skillexchange.app-core-1.13.1-15 C:\Users\Admin\.gradle\caches\9.0.0\transforms\43b0195fee16acd9fb829bcfd871c646\transformed\core-1.13.1\res
+com.example.skillexchange.app-ui-util-release-16 C:\Users\Admin\.gradle\caches\9.0.0\transforms\48d3614a7ec21ad6594fc5df121456ae\transformed\ui-util-release\res
+com.example.skillexchange.app-foundation-release-17 C:\Users\Admin\.gradle\caches\9.0.0\transforms\4b12ff1f0180ccc06d7ddb6bc546bb12\transformed\foundation-release\res
+com.example.skillexchange.app-lifecycle-viewmodel-release-18 C:\Users\Admin\.gradle\caches\9.0.0\transforms\51e269b43e88293d279b3f56218523dd\transformed\lifecycle-viewmodel-release\res
+com.example.skillexchange.app-runtime-release-19 C:\Users\Admin\.gradle\caches\9.0.0\transforms\57b82fc2f289fedb5a79cb82bf6aaa83\transformed\runtime-release\res
+com.example.skillexchange.app-annotation-experimental-1.4.1-20 C:\Users\Admin\.gradle\caches\9.0.0\transforms\5bc3229f26223130fd7e9e9ff00a3866\transformed\annotation-experimental-1.4.1\res
+com.example.skillexchange.app-navigation-runtime-ktx-2.7.7-21 C:\Users\Admin\.gradle\caches\9.0.0\transforms\603758dd8680dd8e02a210ca6f8ddcdf\transformed\navigation-runtime-ktx-2.7.7\res
+com.example.skillexchange.app-lifecycle-process-2.8.3-22 C:\Users\Admin\.gradle\caches\9.0.0\transforms\6332c3a69a90c6fe06d0bed8b66fd902\transformed\lifecycle-process-2.8.3\res
+com.example.skillexchange.app-navigation-compose-2.7.7-23 C:\Users\Admin\.gradle\caches\9.0.0\transforms\64146ab0755797e897723d84350a73ba\transformed\navigation-compose-2.7.7\res
+com.example.skillexchange.app-core-runtime-2.2.0-24 C:\Users\Admin\.gradle\caches\9.0.0\transforms\687420c8e5750b901c1047886960059e\transformed\core-runtime-2.2.0\res
+com.example.skillexchange.app-fragment-1.5.7-25 C:\Users\Admin\.gradle\caches\9.0.0\transforms\6b6c40aff97ebc2d69fe847e24a91b5a\transformed\fragment-1.5.7\res
+com.example.skillexchange.app-material-icons-core-release-26 C:\Users\Admin\.gradle\caches\9.0.0\transforms\6c968fff49aa3ffa1e1560d119861a07\transformed\material-icons-core-release\res
+com.example.skillexchange.app-lifecycle-runtime-release-27 C:\Users\Admin\.gradle\caches\9.0.0\transforms\7065bdca7617069153178f75a033acbd\transformed\lifecycle-runtime-release\res
+com.example.skillexchange.app-lifecycle-runtime-compose-release-28 C:\Users\Admin\.gradle\caches\9.0.0\transforms\750ae83d80780c6aa0f0363a941d9c42\transformed\lifecycle-runtime-compose-release\res
+com.example.skillexchange.app-ui-graphics-release-29 C:\Users\Admin\.gradle\caches\9.0.0\transforms\7f6c753501460b8d19f1c6fb3bf2644b\transformed\ui-graphics-release\res
+com.example.skillexchange.app-play-services-auth-21.3.0-30 C:\Users\Admin\.gradle\caches\9.0.0\transforms\83d860e12e47e8c4ebdba661293dd029\transformed\play-services-auth-21.3.0\res
+com.example.skillexchange.app-play-services-basement-18.4.0-31 C:\Users\Admin\.gradle\caches\9.0.0\transforms\888159652f8438e310cb4341aa62e81f\transformed\play-services-basement-18.4.0\res
+com.example.skillexchange.app-activity-compose-1.8.2-32 C:\Users\Admin\.gradle\caches\9.0.0\transforms\8a689d0f6fa4cbecccb50d1c44384939\transformed\activity-compose-1.8.2\res
+com.example.skillexchange.app-material3-release-33 C:\Users\Admin\.gradle\caches\9.0.0\transforms\958909962f09c216d694d3285bffc12d\transformed\material3-release\res
+com.example.skillexchange.app-material-ripple-release-34 C:\Users\Admin\.gradle\caches\9.0.0\transforms\9a7fc2c831e6ff8586a8f46925724e44\transformed\material-ripple-release\res
+com.example.skillexchange.app-emoji2-1.3.0-35 C:\Users\Admin\.gradle\caches\9.0.0\transforms\9b5a99c2a2542bc0d0958f9e756469f3\transformed\emoji2-1.3.0\res
+com.example.skillexchange.app-firebase-common-21.0.0-36 C:\Users\Admin\.gradle\caches\9.0.0\transforms\9bc65a923afb3a82166630331b14a064\transformed\firebase-common-21.0.0\res
+com.example.skillexchange.app-activity-1.8.2-37 C:\Users\Admin\.gradle\caches\9.0.0\transforms\ac4fc28c960ab3b99302588638a39641\transformed\activity-1.8.2\res
+com.example.skillexchange.app-ui-text-release-38 C:\Users\Admin\.gradle\caches\9.0.0\transforms\ac8b3b4523f73c21c4e4551b444e5c09\transformed\ui-text-release\res
+com.example.skillexchange.app-activity-ktx-1.8.2-39 C:\Users\Admin\.gradle\caches\9.0.0\transforms\ad6198d83afb5cfaed321dab81cc18b7\transformed\activity-ktx-1.8.2\res
+com.example.skillexchange.app-credentials-play-services-auth-1.2.0-rc01-40 C:\Users\Admin\.gradle\caches\9.0.0\transforms\bb0c15553380d6a7a77507bf2a80161f\transformed\credentials-play-services-auth-1.2.0-rc01\res
+com.example.skillexchange.app-ui-test-manifest-1.7.6-41 C:\Users\Admin\.gradle\caches\9.0.0\transforms\bc0a56a9edc599c6ae8beef916cb19ad\transformed\ui-test-manifest-1.7.6\res
+com.example.skillexchange.app-navigation-runtime-2.7.7-42 C:\Users\Admin\.gradle\caches\9.0.0\transforms\be9c7a21666ff801b39d14de4f807fa2\transformed\navigation-runtime-2.7.7\res
+com.example.skillexchange.app-browser-1.4.0-43 C:\Users\Admin\.gradle\caches\9.0.0\transforms\cfbc19f67a5f3b3e1ebabe265c7e795c\transformed\browser-1.4.0\res
+com.example.skillexchange.app-foundation-layout-release-44 C:\Users\Admin\.gradle\caches\9.0.0\transforms\d02932be46bcdd5a3deb2918469e9157\transformed\foundation-layout-release\res
+com.example.skillexchange.app-ui-tooling-data-release-45 C:\Users\Admin\.gradle\caches\9.0.0\transforms\d45921ff7746439191b1a8e8fd34e4d1\transformed\ui-tooling-data-release\res
+com.example.skillexchange.app-profileinstaller-1.3.1-46 C:\Users\Admin\.gradle\caches\9.0.0\transforms\d6ad40c44414e0b8a664f7567ef97068\transformed\profileinstaller-1.3.1\res
+com.example.skillexchange.app-navigation-common-ktx-2.7.7-47 C:\Users\Admin\.gradle\caches\9.0.0\transforms\dc4aedf3d44ce676c89eafc9a282b6e5\transformed\navigation-common-ktx-2.7.7\res
+com.example.skillexchange.app-material-icons-extended-release-48 C:\Users\Admin\.gradle\caches\9.0.0\transforms\dd6e086df00458a8b48216750568da50\transformed\material-icons-extended-release\res
+com.example.skillexchange.app-ui-geometry-release-49 C:\Users\Admin\.gradle\caches\9.0.0\transforms\dddf07714f5b23952d1c0d5a92d7e181\transformed\ui-geometry-release\res
+com.example.skillexchange.app-customview-poolingcontainer-1.0.0-50 C:\Users\Admin\.gradle\caches\9.0.0\transforms\e52a84f74bb35d35973129f6ec73b3bd\transformed\customview-poolingcontainer-1.0.0\res
+com.example.skillexchange.app-animation-release-51 C:\Users\Admin\.gradle\caches\9.0.0\transforms\ebf0a4c939feb69b5c75c9ea6fb41138\transformed\animation-release\res
+com.example.skillexchange.app-lifecycle-livedata-core-2.8.3-52 C:\Users\Admin\.gradle\caches\9.0.0\transforms\f2081aef1a7763309313b7b781d2d2cb\transformed\lifecycle-livedata-core-2.8.3\res
+com.example.skillexchange.app-credentials-1.2.0-rc01-53 C:\Users\Admin\.gradle\caches\9.0.0\transforms\f59bec8f08b0bf556150d7b4797c8075\transformed\credentials-1.2.0-rc01\res
+com.example.skillexchange.app-lifecycle-runtime-ktx-release-54 C:\Users\Admin\.gradle\caches\9.0.0\transforms\f9dcfc09c2c01ea9942ddcb1d092c011\transformed\lifecycle-runtime-ktx-release\res
+com.example.skillexchange.app-savedstate-ktx-1.2.1-55 C:\Users\Admin\.gradle\caches\9.0.0\transforms\fe01ff06128d5418b8b781531579f436\transformed\savedstate-ktx-1.2.1\res
+com.example.skillexchange.app-play-services-base-18.5.0-56 C:\Users\Admin\.gradle\caches\9.0.0\transforms\fe8d10a293d10a6d2cd6cd82ecad051c\transformed\play-services-base-18.5.0\res
+com.example.skillexchange.app-res-57 C:\Users\Admin\Downloads\Skill Exchange\app\build\generated\res\processDebugGoogleServices
+com.example.skillexchange.app-resValues-58 C:\Users\Admin\Downloads\Skill Exchange\app\build\generated\res\resValues\debug
+com.example.skillexchange.app-packageDebugResources-59 C:\Users\Admin\Downloads\Skill Exchange\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.skillexchange.app-packageDebugResources-60 C:\Users\Admin\Downloads\Skill Exchange\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.skillexchange.app-debug-61 C:\Users\Admin\Downloads\Skill Exchange\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.skillexchange.app-debug-62 C:\Users\Admin\Downloads\Skill Exchange\app\src\debug\res
+com.example.skillexchange.app-main-63 C:\Users\Admin\Downloads\Skill Exchange\app\src\main\res

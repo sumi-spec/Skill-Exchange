@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">483495998194-bpu4iavv2d94ki0vvnvs47q8niiurc6i.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">483495998194</string>
+    <string name="google_api_key" translatable="false">AIzaSyBo7PEDAXFH7zFNAp0OiG4svpOb0UFodLg</string>
+    <string name="google_app_id" translatable="false">1:483495998194:android:675cc981285532227c566b</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBo7PEDAXFH7zFNAp0OiG4svpOb0UFodLg</string>
+    <string name="google_storage_bucket" translatable="false">skill-exchange-4564e.firebasestorage.app</string>
+    <string name="project_id" translatable="false">skill-exchange-4564e</string>
+</resources>

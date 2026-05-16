@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "483495998194",
+    "project_id": "skill-exchange-4564e",
+    "storage_bucket": "skill-exchange-4564e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483495998194:android:675cc981285532227c566b",
+        "android_client_info": {
+          "package_name": "com.example.skillexchange"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "483495998194-nl1c7ueudt85gto404r639h6a33dq1kf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.skillexchange",
+            "certificate_hash": "0c6c5d881ee0780e23c7ace4f9834ba29bf2583a"
+          }
+        },
+        {
+          "client_id": "483495998194-bpu4iavv2d94ki0vvnvs47q8niiurc6i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo7PEDAXFH7zFNAp0OiG4svpOb0UFodLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "483495998194-bpu4iavv2d94ki0vvnvs47q8niiurc6i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
